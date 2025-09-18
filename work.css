@@ -1,5 +1,5 @@
 .container{
-    background: url('/bgImage.jpg') no-repeat center/cover;
+    background: url('./bgImage.jpg') no-repeat center/cover;
     width: 100%;
     height: 100vh
 }
